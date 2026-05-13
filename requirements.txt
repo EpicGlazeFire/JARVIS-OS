@@ -1,0 +1,14 @@
+edge-tts
+SpeechRecognition
+pygame
+requests
+pyautogui
+pygetwindow
+beautifulsoup4
+pyaudio
+psutil
+wikipedia
+pywhatkit
+pyjokes
+pillow
+pyinstaller
